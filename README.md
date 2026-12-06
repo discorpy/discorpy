@@ -23,8 +23,6 @@ Discorpy and its algorithms can independently characterize both radial and persp
 with high accuracy across a wide range of distortion strengths - using only a single calibration image 
 and direct computation. This makes the software a practical tool for a wide range of imaging applications.
 
-**Author and maintainer:** Nghia Vo, *NSLS-II, Brookhaven National Laboratory, US; Diamond Light Source, UK.*
-
 Features
 ========
 - The [polynomial model](https://discorpy.readthedocs.io/en/latest/tutorials/methods.html#calculating-coefficients-of-a-polynomial-model-for-radial-distortion-correction) 
@@ -124,3 +122,8 @@ Demonstrations
 - Correct [perspective distortion](https://discorpy.readthedocs.io/en/latest/usage/demo_07.html):
 
     ![perspective_correction](https://github.com/DiamondLightSource/discorpy/raw/master/data/demo/perspective_correction_demo.jpg)
+
+**Author:** Nghia Vo, *NSLS-II, Brookhaven National Laboratory, US; Diamond Light Source, UK.*
+
+**Note:** Discorpy has been moved to this new GitHub organisation from https://github.com/DiamondLightSource/discorpy 
+as of 5 December 2026 for long-term maintenance.
