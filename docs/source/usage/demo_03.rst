@@ -5,7 +5,7 @@ Extracting reference-points from an image and grouping them into lines are the
 most challenging steps in the processing workflow. Calculating coefficients of
 distortion-correction models is straightforward using Discorpy's API. The
 following demo shows how to tweak parameters of pre-processing methods to process
-a challenging `calibration-image <https://github.com/DiamondLightSource/discorpy/blob/master/data/dot_pattern_04.jpg>`__
+a challenging `calibration-image <https://github.com/discorpy/discorpy/blob/main/data/dot_pattern_04.jpg>`__
 which was acquired at Beamline I13, Diamond Light Source.
 
 - First of all, the background of the image is corrected to support the step of

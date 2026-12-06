@@ -10,7 +10,7 @@ The generated pattern was printed and stuck to a flat wall (:numref:`fig_65`).
 Then, its image was taken using the front-facing camera of a Microsoft Surface Pro
 Laptop. The pincushion distortion is visible in the image.
 
-- Load the `chessboard image <https://github.com/DiamondLightSource/discorpy/tree/master/data/laptop_camera>`__,
+- Load the `chessboard image <https://github.com/discorpy/discorpy/tree/main/data/laptop_camera>`__,
   convert to a line-pattern image.
 
     .. code-block:: python
@@ -175,7 +175,7 @@ Laptop. The pincushion distortion is visible in the image.
         before and after unwarping.
 
 - Calculated coefficients of the correction model can be used to unwarp
-  `another image <https://github.com/DiamondLightSource/discorpy/tree/master/data/laptop_camera>`__
+  `another image <https://github.com/discorpy/discorpy/tree/main/data/laptop_camera>`__
   taken by the same camera as demonstrated in :numref:`fig_71`. For a color image, we have
   to correct each channel of the image.
 

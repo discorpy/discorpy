@@ -25,9 +25,9 @@ as well as to correct fisheye distortion in large-field-of-view cameras.
 
 |
 
-**Source code:** https://github.com/DiamondLightSource/discorpy
+**Source code:** https://github.com/discorpy/discorpy
 
-**Examples:** https://github.com/DiamondLightSource/discorpy/tree/master/examples
+**Examples:** https://github.com/discorpy/discorpy/tree/main/examples
 
 **Author:** Nghia T. Vo - NSLS-II, Brookhaven National Laboratory, US; Diamond Light Source, UK.
 

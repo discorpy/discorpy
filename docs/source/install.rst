@@ -67,7 +67,7 @@ Using pip
 Installing from source
 ----------------------
 
-- Download the source from `github <https://github.com/DiamondLightSource/discorpy>`__ (click-> Code -> Download ZIP).
+- Download the source from `github <https://github.com/discorpy/discorpy>`__ (click-> Code -> Download ZIP).
   Unzip to a local folder.
 - Install `Miniconda <https://docs.conda.io/en/latest/miniconda.html>`__ or Anaconda as shown above.
 - Open command prompt, navigate to the source folder, run the following

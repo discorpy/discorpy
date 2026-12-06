@@ -2,7 +2,7 @@ Process an X-ray target image having perspective effect
 =======================================================
 
 The following workflow shows how to use Discorpy to process an X-ray target
-`image <https://github.com/DiamondLightSource/discorpy/blob/master/data/dot_pattern_02.jpg>`__,
+`image <https://github.com/discorpy/discorpy/blob/main/data/dot_pattern_02.jpg>`__,
 acquired at Beamline I13 Diamond Light Source, which has a small perspective effect.
 
 - The following codes load the image, extract reference-points, and group

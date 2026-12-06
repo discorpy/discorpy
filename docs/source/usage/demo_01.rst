@@ -4,7 +4,7 @@ Process a high-quality calibration image
 ========================================
 
 The following workflow shows how to use Discorpy to process a high-quality
-calibration `image <https://github.com/DiamondLightSource/discorpy/blob/master/data/dot_pattern_01.jpg>`__
+calibration `image <https://github.com/discorpy/discorpy/blob/main/data/dot_pattern_01.jpg>`__
 acquired at Beamline I12, Diamond Light Source.
 
 - Load the image:
